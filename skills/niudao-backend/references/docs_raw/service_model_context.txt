@@ -1,0 +1,7 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/use-case/context.html
+
+获取当前登录者的组织信息
+
+在 Java 中获取当前登录者的用户信息、人员成员和角色信息。
+
+参考《上下文组件》后端服务获取上下文

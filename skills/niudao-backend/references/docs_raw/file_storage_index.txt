@@ -1,0 +1,5 @@
+SOURCE: <官方文档域名>/dev-guide/biz-middleware/file-storage/file-storage.html
+
+文件存储
+
+对文档的支持，非结构化数据的存储采用对象存储 MinIO，表单里面使用附件组件

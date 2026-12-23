@@ -1,0 +1,16 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/service-request/custom-mapper.html
+
+自定义 mapper
+何时使用
+
+在系统中定义的数据集，会自动生成 Mapper 类，包括如下6个数据方法
+
+系统还提供为每个数据集再配置若干查询数据方法、修改数据方法和删除数据方法，参考《数据方法》。如果这些方法都不能满足需求，需要自定义 mapper
+
+如何自定义
+
+在 model/service/main/src/main/java/main 目录下添加 mapper 目录，在 mapper 目录下添加 Mapper 类，内容可以参考 model/service/main/src/main/gen-java/main/mapper 目录下系统生成的 Mapper 类，例如实现批量更新数据的 Mapper 类，如下图所示
+
+如何调用
+
+在 service 中引入相应的 Mapper 类，调用其中定义的数据方法，代码如下图所示

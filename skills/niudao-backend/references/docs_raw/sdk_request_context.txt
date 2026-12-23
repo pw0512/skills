@@ -1,0 +1,86 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/appendix/request-context.html
+
+请求上下文工具类 RequestContext
+
+com.justep.context.RequestContext 类用于处理当前请求上下文，如获取当前人成员信息、用户信息等
+
+RequestContext
+
+RequestContext(HttpServletRequest request)
+
+功能：构造函数
+参数：
+    request：当前请求
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+getAllPersonMembers
+
+getAllPersonMembers()
+
+功能：获取当前人的所有人员成员信息，参考《人员成员 PersonMember》
+返回： List <PersonMember>：人员成员集合
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    List<PersonMember> all = requestContext.getAllPersonMembers();
+getCurrentPersonMember
+
+getCurrentPersonMember(HttpServletRequest request)
+
+功能：获取当前人员成员
+返回：
+    PersonMember：人员成员
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    PersonMember current = context.getCurrentPersonMember(request);
+
+注意：通过AuthUtil.tokenLogin登录后不能直接调用此API获取相关的信息，可以用/uaa/userinfo获取用户信息，用/uaa/dbrest/orgs获取组织信息
+
+getMainPersonMember
+
+getMainPersonMember()
+
+功能：获取当前人的主岗人员成员信息
+返回：
+    PersonMember：人员成员
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    PersonMember personMember = context.getMainPersonMember();
+getRoles
+
+getRoles()
+
+功能：获取当前人的所有角色信息
+返回：
+    List<Role>：角色集合
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    List<Role> roles = context.getRoles();
+hasRole
+
+hasRole(String roleCode)
+
+功能：判断当前人是否有目标角色
+参数：
+    roleCode：角色编码
+返回：
+    boolean：有无角色
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    boolean has = context.hasRole(roleCode);
+getUserInfo
+
+getUserInfo()
+
+功能：获取当前用户的用户信息
+返回：
+    UserInfo：用户信息
+示例：
+    HttpServletRequest request = SpringWebUtil.getRequest();
+    RequestContext context = ContextUtil.getRequestContext(request);
+    UserInfo userInfo = context.getUserInfo();

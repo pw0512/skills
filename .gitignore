@@ -1,0 +1,5 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.skills_store_lock.json

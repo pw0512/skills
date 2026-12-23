@@ -1,0 +1,16 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/service-request/custom-controller.html
+
+自定义 controller
+何时使用
+
+在系统中定义的服务请求，会自动生成 controller，何时需要开发者自定义 controller ?
+
+系统定义的服务请求的参数和返回值有限制，例如不支持文件作为参数，遇到类似情况时，需要自定义 controller
+
+如何自定义
+
+在 model/service/main/src/main/java/main 目录下添加 controller 目录，在 controller 目录下添加 Controller 类，内容可以参考 model/service/main/src/main/gen-java/main/controller 目录下系统生成的 Controller 类，例如实现文件上传自定义的 Controller 类，如下图所示
+
+前端如何调用
+
+自定义 controller 不能使用服务请求组件，可以使用网络请求组件，或写代码调用，参考《前端调用服务》

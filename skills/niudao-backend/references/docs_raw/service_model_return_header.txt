@@ -1,0 +1,5 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/code-model/request-return-header.html
+
+请求返回头
+
+在请求定义中，可以定义返回头的参数和值，值是常量。更复杂的返回头需通过自定义 controller 实现。

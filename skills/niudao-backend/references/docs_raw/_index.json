@@ -1,0 +1,337 @@
+{
+  "service_model_principle": {
+    "ok": true,
+    "len": 295,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/principle.html"
+  },
+  "service_model_write_code": {
+    "ok": true,
+    "len": 253,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/write-code.html"
+  },
+  "service_model_service": {
+    "ok": true,
+    "len": 333,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/service.html"
+  },
+  "service_model_request": {
+    "ok": true,
+    "len": 1169,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/request.html"
+  },
+  "service_model_mapper": {
+    "ok": true,
+    "len": 1075,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/mapper.html"
+  },
+  "service_model_custom_mapper": {
+    "ok": true,
+    "len": 369,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/custom-mapper.html"
+  },
+  "service_model_custom_controller": {
+    "ok": true,
+    "len": 409,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/service-request/custom-controller.html"
+  },
+  "service_model_code_model": {
+    "ok": true,
+    "len": 652,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model.html"
+  },
+  "service_model_enable_transactions": {
+    "ok": true,
+    "len": 1631,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/enable-transactions.html"
+  },
+  "service_model_env_variables": {
+    "ok": true,
+    "len": 2725,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/use-environment-variables.html"
+  },
+  "service_model_external_dependency": {
+    "ok": true,
+    "len": 1093,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/import-external-dependency.html"
+  },
+  "service_model_compile": {
+    "ok": true,
+    "len": 702,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/compile-operate.html"
+  },
+  "service_model_return_header": {
+    "ok": true,
+    "len": 60,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/request-return-header.html"
+  },
+  "service_model_maven_parent": {
+    "ok": true,
+    "len": 3180,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/code-model/parent-child-project.html"
+  },
+  "service_model_java_exception": {
+    "ok": true,
+    "len": 13423,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/java-exception.html"
+  },
+  "service_model_long_time_service": {
+    "ok": true,
+    "len": 1563,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/long-time-service.html"
+  },
+  "service_model_backend_call": {
+    "ok": true,
+    "len": 2011,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/backend-call-service.html"
+  },
+  "service_model_get_domain": {
+    "ok": true,
+    "len": 2059,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/backend-call-service/get-domain.html"
+  },
+  "service_model_long_time_sql": {
+    "ok": true,
+    "len": 10760,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/backend-call-service/long-time-sql.html"
+  },
+  "service_model_context": {
+    "ok": true,
+    "len": 65,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/context.html"
+  },
+  "service_model_page_data": {
+    "ok": true,
+    "len": 2928,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/sb-return-page-data.html"
+  },
+  "service_model_redis": {
+    "ok": true,
+    "len": 2498,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/redis.html"
+  },
+  "service_model_get_db_params": {
+    "ok": true,
+    "len": 2799,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/get-external-database.html"
+  },
+  "service_model_spring_context": {
+    "ok": true,
+    "len": 7445,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/spring-context.html"
+  },
+  "service_model_add_module": {
+    "ok": true,
+    "len": 1223,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/add-service-module.html"
+  },
+  "service_model_multi_database": {
+    "ok": true,
+    "len": 1620,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/mybatis-multi-database.html"
+  },
+  "service_model_multi_queries": {
+    "ok": true,
+    "len": 912,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/use-case/allow-multi-queries.html"
+  },
+  "service_model_compile_extend": {
+    "ok": true,
+    "len": 133,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/develop-extension/service-compile-extend.html"
+  },
+  "sdk_index": {
+    "ok": true,
+    "len": 8,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix.html"
+  },
+  "sdk_service_util": {
+    "ok": true,
+    "len": 25062,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/service-util.html"
+  },
+  "sdk_spring_web_util": {
+    "ok": true,
+    "len": 553,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/spring-web-util.html"
+  },
+  "sdk_context_util": {
+    "ok": true,
+    "len": 1111,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/context-util.html"
+  },
+  "sdk_request_context": {
+    "ok": true,
+    "len": 2081,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/request-context.html"
+  },
+  "sdk_auth_util": {
+    "ok": true,
+    "len": 1157,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/auth-util.html"
+  },
+  "sdk_request_util": {
+    "ok": true,
+    "len": 1431,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/request-util.html"
+  },
+  "sdk_json_util": {
+    "ok": true,
+    "len": 2787,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/json-util.html"
+  },
+  "sdk_url_util": {
+    "ok": true,
+    "len": 798,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/url-util.html"
+  },
+  "sdk_tenant_util": {
+    "ok": true,
+    "len": 169,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/tenant-util.html"
+  },
+  "sdk_password_util": {
+    "ok": true,
+    "len": 893,
+    "url": "<官方文档域名>/dev-guide/biz-model/service-model/appendix/password-util.html"
+  },
+  "data_backend_index": {
+    "ok": true,
+    "len": 177,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/backend-access-data/backend-access-data.html"
+  },
+  "data_mybatis": {
+    "ok": true,
+    "len": 2994,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/backend-access-data/mybatis-use.html"
+  },
+  "data_java_sdk": {
+    "ok": true,
+    "len": 16466,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/backend-access-data/java-sdk.html"
+  },
+  "data_engine": {
+    "ok": true,
+    "len": 574,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/data-engine.html"
+  },
+  "data_access_func": {
+    "ok": true,
+    "len": 9102,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/data-access-func.html"
+  },
+  "data_get_file_stream": {
+    "ok": true,
+    "len": 397,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/advance-features/get-file-stream.html"
+  },
+  "data_multi_datasource": {
+    "ok": true,
+    "len": 4101,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/advance-features/multiple-datasource.html"
+  },
+  "data_code_model": {
+    "ok": true,
+    "len": 2607,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/code-model/code-model.html"
+  },
+  "data_method_extend": {
+    "ok": true,
+    "len": 4241,
+    "url": "<官方文档域名>/dev-guide/biz-model/data-model/backend-access-data/data-method-extend.html"
+  },
+  "file_storage_index": {
+    "ok": true,
+    "len": 45,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/file-storage.html"
+  },
+  "file_storage_java_sdk": {
+    "ok": true,
+    "len": 4589,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/file-storage-api.html"
+  },
+  "file_storage_upload_download": {
+    "ok": true,
+    "len": 6933,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/attachment-download-package.html"
+  },
+  "file_storage_aop_image": {
+    "ok": true,
+    "len": 6413,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/file-aop-deal-image.html"
+  },
+  "file_storage_custom_save": {
+    "ok": true,
+    "len": 13008,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/custom-save.html"
+  },
+  "file_storage_watermark": {
+    "ok": true,
+    "len": 5909,
+    "url": "<官方文档域名>/dev-guide/biz-middleware/file-storage/attachment-watermark.html"
+  },
+  "arch_framework_design": {
+    "ok": true,
+    "len": 572,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/framework-design.html"
+  },
+  "arch_runtime_svc": {
+    "ok": true,
+    "len": 1383,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/svc-explain/runtime-svc.html"
+  },
+  "arch_database_svc": {
+    "ok": true,
+    "len": 3095,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/svc-explain/database-svc.html"
+  },
+  "arch_storage_svc": {
+    "ok": true,
+    "len": 741,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/svc-explain/storage-svc.html"
+  },
+  "arch_business_svc": {
+    "ok": true,
+    "len": 542,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/svc-explain/business-svc.html"
+  },
+  "arch_redis_use": {
+    "ok": true,
+    "len": 1505,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/classic-case/redis-use.html"
+  },
+  "arch_outerdb_use": {
+    "ok": true,
+    "len": 240,
+    "url": "<官方文档域名>/dev-guide/biz-model/framework-design/classic-case/outerdb-use.html"
+  },
+  "module_spec": {
+    "ok": true,
+    "len": 7815,
+    "url": "<官方文档域名>/dev-guide/app-dev/app-framework/service-module/module.html"
+  },
+  "module_springboot": {
+    "ok": true,
+    "len": 22699,
+    "url": "<官方文档域名>/dev-guide/app-dev/app-framework/service-module/module-example-springboot.html"
+  },
+  "app_architecture": {
+    "ok": true,
+    "len": 2563,
+    "url": "<官方文档域名>/dev-guide/app-dev/app-framework/app-architecture.html"
+  },
+  "org_service_meta_info": {
+    "ok": true,
+    "len": 8187,
+    "url": "<官方文档域名>/dev-guide/biz-model/ogn-auth-model/serviceMetaInfo.html"
+  },
+  "org_context_comp": {
+    "ok": true,
+    "len": 6266,
+    "url": "<官方文档域名>/dev-guide/biz-model/ogn-auth-model/user-permission-info/context-comp.html"
+  },
+  "org_java_sdk": {
+    "ok": true,
+    "len": 1419,
+    "url": "<官方文档域名>/dev-guide/biz-model/ogn-auth-model/appendix/org-java-sdk.html"
+  }
+}

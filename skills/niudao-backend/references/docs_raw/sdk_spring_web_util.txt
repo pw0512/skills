@@ -1,0 +1,31 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/appendix/spring-web-util.html
+
+Spring 请求工具类 SpringWebUtil
+
+com.justep.util.SpringWebUtil 类用来获取当前请求和响应的信息
+
+getRequest
+
+getRequest()
+
+功能：获取当前请求的信息
+参数：
+返回：
+    类型：HttpServletRequest
+示例：
+    HttpServletRequest req = SpringWebUtil.getRequest();
+    HttpHeaders headers = new HttpHeaders();  
+    if (req.getHeader("Referer") != null){
+        headers.add("Referer", req.getHeader("Referer"));
+    }
+getResponse
+
+getResponse()
+
+功能：获取当前请求响应的信息，
+参数：
+返回：
+    类型：HttpServletResponse
+示例：
+    HttpServletResponse rep = SpringWebUtil.getResponse();
+    rsp.setHeader("Set-Cookie", cookies.get(0));

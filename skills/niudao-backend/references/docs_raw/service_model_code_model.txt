@@ -1,0 +1,25 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/code-model.html
+
+代码模型
+
+一个服务就是一个 xx.service.m 文件，一个请求就是 servcie.m 文件中的一个 action 节点
+
+在主模块 main 中，添加一个服务 fuwu，在 model/service/main 目录下生成 fuwu.service.m 文件，在服务中添加一个请求 qingqiu，在 service.m 文件中生成一个 action 节点。
+
+fuwu.service.m 文件内容如下
+
+<service filepath="service/main/fuwu.service.m">
+    <label language="zh_CN">服务</label>
+    <uses/>
+    <action xmlns="http://www.justep.com/model" name="qingqiu">
+        <label language="zh_CN">请求</label>
+        <param/>
+        <reply>
+            <field name="result" dataType="String" resultType="basic"/>
+        </reply>
+        <http>
+            <request url="/qingqiu"/>
+        </http>
+        <exception/>
+    </action>
+</service>

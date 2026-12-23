@@ -1,0 +1,16 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/appendix/tenant-util.html
+
+租户工具类 TenantUtil
+
+com.justep.util.TenantUtil类实现的API主要是获取当前租户相关的信息
+
+getTenantCode
+
+getTenantCode()
+
+功能：获取当前租户code
+参数：
+返回：
+    类型：String
+示例：
+    TenantUtil.getTenantCode()

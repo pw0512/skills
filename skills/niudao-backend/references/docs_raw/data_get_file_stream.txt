@@ -1,0 +1,26 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/data-model/advance-features/get-file-stream.html
+
+获取附件流
+
+DBRest 提供一个接口，获取附件中的文件流。
+
+接口说明
+请求URL：
+    域名/微服务名/模块名/dbrest/数据集标识
+请求方法：
+    GET
+请求头：
+    dbrest-resource : class - 固定值，表示参数中使用的是数据集中定义的标识
+请求参数：
+    \$get - 获取附件流，参数格式为：附件列标识.stream(附件列中的文件序号)，附件列中的文件序号从0开始，例如：$get=files.stream(0)
+    其他参数
+请求返回：
+    文件流
+
+其他参数，参考《数据访问接口》
+
+接口案例
+
+获取订单编号22的附件（列标识：files）中的第一个文件的文件流，url 如下：
+
+    域名/微服务名/main/dbrest/saleOrder?$get=files.stream(0)&orderNo=eq.22

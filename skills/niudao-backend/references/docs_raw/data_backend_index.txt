@@ -1,0 +1,12 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/data-model/backend-access-data/backend-access-data.html
+
+后端访问数据
+
+除了在前端访问数据，基于业务场景，我们也经常需要在后端写 Java 代码来进行数据的访问。在后端定义的服务接口，也方便在前端进行调用。
+
+后端访问数据的方式，主要有以下几种方式：
+
+使用自动生成的 mapper 类
+使用 MyBatis-Plus 的通用方法
+使用封装 DBRest 的 Java SDK
+扩展 DBRest 的自定义方法

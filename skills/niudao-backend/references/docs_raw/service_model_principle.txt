@@ -1,0 +1,17 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/principle.html
+
+技术架构和运行原理
+
+服务模型采用 SpringBoot 开发框架，以 Maven 为项目构建和管理的工具，使用 Java 语言开发。定义后端服务和请求接口，使用 Restful 风格，支持 OpenAPI 3.0 协议。
+
+逻辑实现方式
+
+服务逻辑支持画代码和写代码两种方式
+
+画代码：通过图元定义服务逻辑，生成 Java 代码
+
+写代码:直接写 Java 代码，支持本地 IDE 模式，支持开发人员在 Eclipse、IDEA 等专业开发工具中编程调试
+
+守护进程
+
+服务编译出错后，为保证 DBRest 等服务能照常使用，java-runtime 启动守护进程 boot-daemon

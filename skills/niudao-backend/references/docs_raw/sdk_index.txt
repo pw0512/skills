@@ -1,0 +1,3 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/appendix.html
+
+Java SDK

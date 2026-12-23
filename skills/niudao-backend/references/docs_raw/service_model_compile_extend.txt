@@ -1,0 +1,9 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/develop-extension/service-compile-extend.html
+
+编译扩展
+
+编译时通过设置编译扩展，可以在 controller 的类或函数上增加 import 类和注解。
+
+例如在某个请求上增加 @Transactional 注解，设置如下图所示。
+
+服务编译后，controller 文件中多出了上图中设置的代码，如下图所示。

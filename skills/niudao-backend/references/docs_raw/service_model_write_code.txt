@@ -1,0 +1,9 @@
+SOURCE: <官方文档域名>/dev-guide/biz-model/service-model/service-request/write-code.html
+
+写代码（专业代码开发）
+
+开发方式和使用其他工具开发 Java 项目一样。在 java 目录下，写 service，也可以添加 controller 和 mapper。
+
+在进行专业代码开发时，建议使用本地 IDE，因为云 IDE 环境下无法获取便于开发的代码提示。
+
+本地 IDE 是系统提供的用于进行专业代码开发的工具。将 model 下的文件下载到本地计算机上，数据库依旧连接云端的数据库，通过 Eclipse 等开发工具，调试运行。目前只提供了 windows 的版本。具体使用参考《本地 IDE》
